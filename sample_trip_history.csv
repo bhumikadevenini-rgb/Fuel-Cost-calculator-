@@ -1,0 +1,31 @@
+Date,Route,Vehicle,Fuel_Type,Distance_km,Fuel_Used_L,Fuel_Price_per_L,Total_Cost
+2026-12-01,City Errands,Hyundai Creta (Diesel),Diesel,178.3,9.64,92.34,890.16
+2026-12-02,Weekend Highway,Honda Civic (2023),Petrol,137.4,8.33,100.75,839.25
+2026-12-03,City Errands,Hyundai Creta (Diesel),Diesel,35.5,1.92,92.34,177.29
+2026-12-04,City Errands,Honda Civic (2023),Petrol,138.2,8.38,100.75,844.29
+2026-12-05,Airport Drop,Maruti Suzuki Swift,Petrol,26.6,1.21,100.75,121.91
+2026-12-06,Airport Drop,Maruti Suzuki Swift,Petrol,58.5,2.66,100.75,268.0
+2026-12-07,Weekend Highway,Honda Civic (2023),Petrol,141.6,8.58,100.75,864.44
+2026-12-08,Home - Office,Maruti Suzuki Swift,Petrol,16.4,0.75,100.75,75.56
+2026-12-09,Weekend Highway,Honda Civic (2023),Petrol,122.6,7.43,100.75,748.57
+2026-12-10,City Errands,Hyundai Creta (Diesel),Diesel,108.5,5.86,92.34,541.11
+2026-12-11,Home - Office,Hyundai Creta (Diesel),Diesel,216.6,11.71,92.34,1081.3
+2026-12-12,Client Visit,Hyundai Creta (Diesel),Diesel,191.3,10.34,92.34,954.8
+2026-12-13,Airport Drop,Honda Civic (2023),Petrol,28.3,1.72,100.75,173.29
+2026-12-14,Weekend Highway,Honda Civic (2023),Petrol,213.0,12.91,100.75,1300.68
+2026-12-15,Client Visit,Maruti Suzuki Swift,Petrol,77.4,3.52,100.75,354.64
+2026-12-16,Airport Drop,Maruti Suzuki Swift,Petrol,155.3,7.06,100.75,711.3
+2026-12-17,City Errands,Hyundai Creta (Diesel),Diesel,140.0,7.57,92.34,699.01
+2026-12-18,Weekend Highway,Maruti Suzuki Swift,Petrol,95.2,4.33,100.75,436.25
+2026-12-19,Weekend Highway,Maruti Suzuki Swift,Petrol,102.2,4.65,100.75,468.49
+2026-12-20,Weekend Highway,Maruti Suzuki Swift,Petrol,21.4,0.97,100.75,97.73
+2026-12-21,Weekend Highway,Maruti Suzuki Swift,Petrol,107.2,4.87,100.75,490.65
+2026-12-22,Airport Drop,Maruti Suzuki Swift,Petrol,205.0,9.32,100.75,938.99
+2026-12-23,Client Visit,Honda Civic (2023),Petrol,212.0,12.85,100.75,1294.64
+2026-12-24,Client Visit,Honda Civic (2023),Petrol,70.6,4.28,100.75,431.21
+2026-12-25,Airport Drop,Maruti Suzuki Swift,Petrol,212.9,9.68,100.75,975.26
+2026-12-26,Client Visit,Honda Civic (2023),Petrol,43.9,2.66,100.75,268.0
+2026-12-27,Home - Office,Honda Civic (2023),Petrol,18.2,1.1,100.75,110.82
+2026-12-28,City Errands,Honda Civic (2023),Petrol,55.7,3.38,100.75,340.54
+2026-12-29,City Errands,Hyundai Creta (Diesel),Diesel,159.9,8.64,92.34,797.82
+2026-12-30,Client Visit,Hyundai Creta (Diesel),Diesel,173.1,9.36,92.34,864.3
