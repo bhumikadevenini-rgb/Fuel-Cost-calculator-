@@ -1,0 +1,9 @@
+Vehicle,Category,Fuel_Type,Efficiency_km_per_L,Tank_Capacity_L
+Honda Civic (2023),Sedan,Petrol,16.5,47.0
+Toyota Corolla Hybrid,Sedan,Petrol,23.0,43.0
+Maruti Suzuki Swift,Hatchback,Petrol,22.0,37.0
+Hyundai Creta (Diesel),SUV,Diesel,18.5,50.0
+Toyota Fortuner,SUV,Diesel,12.0,80.0
+Ford F-150,Truck,Petrol,8.5,98.0
+Royal Enfield Classic 350,Motorcycle,Petrol,35.0,13.0
+Tata Nexon EV (Ref),EV,Electric,7.5,40.5
